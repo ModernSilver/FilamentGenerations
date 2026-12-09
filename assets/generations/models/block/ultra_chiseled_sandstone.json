@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_column",
   "textures": {
-    "end": "generations_core:block/ultra_sandstone_top",
-    "side": "generations_core:block/ultra_chiseled_sandstone"
+    "end": "generations:block/ultra_sandstone_top",
+    "side": "generations:block/ultra_chiseled_sandstone"
   }
 }

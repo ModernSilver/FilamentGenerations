@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/ultra_sand"
+    "all": "generations:block/ultra_sand"
   }
 }

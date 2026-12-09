@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:block/double_ballonlea_green_mushroom"
+    "layer0": "generations:block/double_ballonlea_green_mushroom"
   }
 }

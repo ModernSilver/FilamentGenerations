@@ -2,6 +2,6 @@
   "parent": "minecraft:block/pointed_dripstone",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "generations_core:block/pointed_charge_dripstone_up_base"
+    "cross": "generations:block/pointed_charge_dripstone_up_base"
   }
 }

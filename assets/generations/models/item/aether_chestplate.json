@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/armor/aether_chestplate"
+    "layer0": "generations:item/armor/aether_chestplate"
   }
 }

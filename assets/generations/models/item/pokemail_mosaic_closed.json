@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/mail/pokemail_mosaic_closed"
+    "layer0": "generations:item/mail/pokemail_mosaic_closed"
   }
 }

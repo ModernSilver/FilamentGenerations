@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_column_horizontal",
   "textures": {
-    "end": "generations_core:block/ghost_pillar_top",
-    "side": "generations_core:block/ghost_pillar"
+    "end": "generations:block/ghost_pillar_top",
+    "side": "generations:block/ghost_pillar"
   }
 }

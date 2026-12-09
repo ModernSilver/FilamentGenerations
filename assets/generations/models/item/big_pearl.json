@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/valuables/big_pearl"
+    "layer0": "generations:item/valuables/big_pearl"
   }
 }

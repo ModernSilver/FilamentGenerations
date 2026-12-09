@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/restoration/energy_powder"
+    "layer0": "generations:item/restoration/energy_powder"
   }
 }

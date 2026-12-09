@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/floor_1"
+    "all": "generations:block/floor_1"
   }
 }

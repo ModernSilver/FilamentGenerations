@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/restoration/fresh_water"
+    "layer0": "generations:item/restoration/fresh_water"
   }
 }

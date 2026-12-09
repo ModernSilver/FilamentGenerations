@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/unimplemented/mystic_ticket"
+    "layer0": "generations:item/unimplemented/mystic_ticket"
   }
 }

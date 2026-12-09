@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/golden_temple_dark_prismarine"
+    "all": "generations:block/golden_temple_dark_prismarine"
   }
 }

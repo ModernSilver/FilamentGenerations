@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/form_items/belle_costume"
+    "layer0": "generations:item/form_items/belle_costume"
   }
 }

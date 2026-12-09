@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/sapphire_block"
+    "all": "generations:block/sapphire_block"
   }
 }

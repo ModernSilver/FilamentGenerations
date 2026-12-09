@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/yellow_marble"
+    "all": "generations:block/yellow_marble"
   }
 }

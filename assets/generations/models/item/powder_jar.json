@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/unimplemented/powder_jar"
+    "layer0": "generations:item/unimplemented/powder_jar"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/valuables/star_piece"
+    "layer0": "generations:item/valuables/star_piece"
   }
 }

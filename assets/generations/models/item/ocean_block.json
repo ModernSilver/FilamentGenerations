@@ -1,3 +1,3 @@
 {
-  "parent": "generations_core:block/ocean_block"
+  "parent": "generations:block/ocean_block"
 }

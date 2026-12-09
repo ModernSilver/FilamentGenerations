@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/restoration/max_soup"
+    "layer0": "generations:item/restoration/max_soup"
   }
 }

@@ -1,0 +1,15 @@
+{
+    "id": "generations:adrenaline_orb",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Adrenaline Orb"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/adrenaline_orb"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

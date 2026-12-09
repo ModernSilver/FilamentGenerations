@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/held_items/incense/rock_incense"
+    "layer0": "generations:item/held_items/incense/rock_incense"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/restoration/basic_mint_poke_puff"
+    "layer0": "generations:item/restoration/basic_mint_poke_puff"
   }
 }

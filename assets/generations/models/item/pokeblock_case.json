@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/unimplemented/pokeblock_case"
+    "layer0": "generations:item/unimplemented/pokeblock_case"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "generations_core:item/tools/ultrite_pickaxe"
+    "layer0": "generations:item/tools/ultrite_pickaxe"
   }
 }

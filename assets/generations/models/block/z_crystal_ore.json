@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/ores/z_crystal_ore"
+    "all": "generations:block/ores/z_crystal_ore"
   }
 }

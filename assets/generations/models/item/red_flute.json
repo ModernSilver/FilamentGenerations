@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/restoration/red_flute"
+    "layer0": "generations:item/restoration/red_flute"
   }
 }

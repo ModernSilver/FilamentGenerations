@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/ingots/z_ingot"
+    "layer0": "generations:item/ingots/z_ingot"
   }
 }

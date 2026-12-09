@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "generations_core:block/tall_ballonlea_pink_mushroom"
+    "cross": "generations:block/tall_ballonlea_pink_mushroom"
   }
 }

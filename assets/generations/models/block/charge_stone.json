@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/charge_stone"
+    "all": "generations:block/charge_stone"
   }
 }

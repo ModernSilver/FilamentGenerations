@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/consumable/pinap_juice"
+    "layer0": "generations:item/consumable/pinap_juice"
   }
 }

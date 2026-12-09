@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "generations_core:block/flowers/ynoep_top"
+    "cross": "generations:block/flowers/ynoep_top"
   }
 }

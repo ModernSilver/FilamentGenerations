@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:block/flowers/dichro_eulb"
+    "layer0": "generations:block/flowers/dichro_eulb"
   }
 }

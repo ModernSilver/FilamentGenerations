@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/unimplemented/grubby_hanky"
+    "layer0": "generations:item/unimplemented/grubby_hanky"
   }
 }

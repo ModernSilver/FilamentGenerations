@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/valuables/gold_leaf"
+    "layer0": "generations:item/valuables/gold_leaf"
   }
 }

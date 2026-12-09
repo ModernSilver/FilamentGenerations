@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generations_core:block/ghost_lantern"
+    "all": "generations:block/ghost_lantern"
   }
 }

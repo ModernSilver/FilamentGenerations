@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations_core:item/unimplemented/ride_pager"
+    "layer0": "generations:item/unimplemented/ride_pager"
   }
 }
