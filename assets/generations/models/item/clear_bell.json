@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/clear_bell"
+    "layer0": "generations:item/quest_items/clear_bell"
   }
 }

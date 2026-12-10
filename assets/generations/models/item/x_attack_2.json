@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/x_attack_2"
+    "layer0": "generations:item/quest_items/x_attack_2"
   }
 }

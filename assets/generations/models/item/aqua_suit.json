@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/aqua_suit"
+    "layer0": "generations:item/quest_items/aqua_suit"
   }
 }

@@ -1,0 +1,15 @@
+{
+    "id": "generations:fame_checker",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Fame Checker"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/fame_checker"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

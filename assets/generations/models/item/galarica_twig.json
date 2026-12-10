@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/galarica_twig"
+    "layer0": "generations:item/quest_items/galarica_twig"
   }
 }

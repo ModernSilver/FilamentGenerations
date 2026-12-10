@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/super_lure"
+    "layer0": "generations:item/quest_items/super_lure"
   }
 }

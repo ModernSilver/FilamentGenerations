@@ -1,0 +1,15 @@
+{
+    "id": "generations:mystic_ticket",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Mystic Ticket"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/mystic_ticket"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

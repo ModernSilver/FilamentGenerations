@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/colress_machine"
+    "layer0": "generations:item/quest_items/colress_machine"
   }
 }

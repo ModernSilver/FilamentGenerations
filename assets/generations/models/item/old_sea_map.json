@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/old_sea_map"
+    "layer0": "generations:item/quest_items/old_sea_map"
   }
 }

@@ -1,0 +1,15 @@
+{
+    "id": "generations:card_key",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Card Key"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/card_key"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

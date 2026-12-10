@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/sonias_book"
+    "layer0": "generations:item/quest_items/sonias_book"
   }
 }

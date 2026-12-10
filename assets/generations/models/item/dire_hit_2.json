@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/dire_hit_2"
+    "layer0": "generations:item/quest_items/dire_hit_2"
   }
 }

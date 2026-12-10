@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/roto_exp_points"
+    "layer0": "generations:item/quest_items/roto_exp_points"
   }
 }

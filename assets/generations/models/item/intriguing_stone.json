@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/intriguing_stone"
+    "layer0": "generations:item/quest_items/intriguing_stone"
   }
 }

@@ -1,0 +1,15 @@
+{
+    "id": "generations:aurora_ticket",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Aurora Ticket"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/aurora_ticket"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

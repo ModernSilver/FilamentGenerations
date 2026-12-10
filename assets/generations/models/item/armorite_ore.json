@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/armorite_ore"
+    "layer0": "generations:item/quest_items/armorite_ore"
   }
 }

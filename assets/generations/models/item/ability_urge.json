@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/ability_urge"
+    "layer0": "generations:item/quest_items/ability_urge"
   }
 }

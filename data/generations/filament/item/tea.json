@@ -1,0 +1,15 @@
+{
+    "id": "generations:tea",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Tea"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/tea_gen3"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

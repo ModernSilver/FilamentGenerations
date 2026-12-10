@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/silver_nanab_berry"
+    "layer0": "generations:item/quest_items/silver_nanab_berry"
   }
 }

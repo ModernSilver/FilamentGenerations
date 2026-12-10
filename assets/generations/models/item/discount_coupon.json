@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/discount_coupon"
+    "layer0": "generations:item/quest_items/discount_coupon"
   }
 }

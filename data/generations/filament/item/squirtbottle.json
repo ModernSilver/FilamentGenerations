@@ -1,0 +1,15 @@
+{
+    "id": "generations:squirtbottle",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Squirtbottle"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/squirt_bottle"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

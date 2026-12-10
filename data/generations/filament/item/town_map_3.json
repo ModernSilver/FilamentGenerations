@@ -1,0 +1,15 @@
+{
+    "id": "generations:town_map_3",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Town Map"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/town_map_3"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

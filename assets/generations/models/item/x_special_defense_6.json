@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/x_special_defense_6"
+    "layer0": "generations:item/quest_items/x_special_defense_6"
   }
 }

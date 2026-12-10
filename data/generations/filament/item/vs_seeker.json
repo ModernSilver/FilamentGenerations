@@ -1,0 +1,15 @@
+{
+    "id": "generations:vs_seeker",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Vs. Seeker"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/vs_seeker"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

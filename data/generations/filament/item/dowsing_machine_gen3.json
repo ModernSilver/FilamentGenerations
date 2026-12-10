@@ -1,0 +1,15 @@
+{
+    "id": "generations:dowsing_machine_gen3",
+    "vanillaItem": "minecraft:paper",
+	  "translations": {
+      "en_us": "Itemfinder"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/dowsing_machine_gen3"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

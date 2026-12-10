@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "generations:item/quest_items/dowsing_machine_gen3"
+  }
+}

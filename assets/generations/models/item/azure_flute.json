@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/azure_flute"
+    "layer0": "generations:item/quest_items/azure_flute"
   }
 }

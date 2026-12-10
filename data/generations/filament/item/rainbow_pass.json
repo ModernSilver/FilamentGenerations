@@ -1,0 +1,15 @@
+{
+    "id": "generations:rainbow_pass",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Rainbow Pass"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/rainbow_pass"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "id": "generations:oaks_parcel",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Oak's Parcel"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/oaks_parcel"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "id": "generations:meteorite",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Meteorite"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/meteorite"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

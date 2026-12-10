@@ -1,0 +1,15 @@
+{
+    "id": "generations:sapphire_quest",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Sapphire"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/sapphire_quest"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

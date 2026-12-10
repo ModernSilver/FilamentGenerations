@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/poffin_case"
+    "layer0": "generations:item/quest_items/poffin_case"
   }
 }

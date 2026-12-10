@@ -1,0 +1,15 @@
+{
+    "id": "generations:berry_pouch",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Berry Pouch"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/berry_pouch"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

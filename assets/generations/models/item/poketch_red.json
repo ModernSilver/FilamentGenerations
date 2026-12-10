@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/poketch_red"
+    "layer0": "generations:item/quest_items/poketch_red"
   }
 }

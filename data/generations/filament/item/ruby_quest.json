@@ -1,0 +1,15 @@
+{
+    "id": "generations:ruby_quest",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Ruby"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/ruby_quest"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/bike_voucher"
+    "layer0": "generations:item/quest_items/bike_voucher"
   }
 }

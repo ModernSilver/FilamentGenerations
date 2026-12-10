@@ -1,0 +1,15 @@
+{
+    "id": "generations:poke_flute",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "PokeFlute"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/poke_flute"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

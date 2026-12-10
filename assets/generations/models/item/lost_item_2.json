@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/lost_item_2"
+    "layer0": "generations:item/quest_items/lost_item_2"
   }
 }

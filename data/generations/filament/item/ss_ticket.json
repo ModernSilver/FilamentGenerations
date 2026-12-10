@@ -1,0 +1,15 @@
+{
+    "id": "generations:ss_ticket",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "SS Ticket"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/ss_ticket"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/loot_sack"
+    "layer0": "generations:item/quest_items/loot_sack"
   }
 }

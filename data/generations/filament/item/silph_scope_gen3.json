@@ -1,0 +1,15 @@
+{
+    "id": "generations:silph_scope_gen3",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Silph Scope"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/silph_scope_gen3"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

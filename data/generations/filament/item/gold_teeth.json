@@ -1,0 +1,15 @@
+{
+    "id": "generations:gold_teeth",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Gold Teeth"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/gold_teeth"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

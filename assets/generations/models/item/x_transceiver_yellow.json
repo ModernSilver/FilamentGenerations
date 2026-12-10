@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/x_transceiver_yellow"
+    "layer0": "generations:item/quest_items/x_transceiver_yellow"
   }
 }

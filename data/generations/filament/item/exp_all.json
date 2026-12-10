@@ -1,0 +1,15 @@
+{
+    "id": "generations:exp_all",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Exp. All"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/exp_all"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

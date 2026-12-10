@@ -1,0 +1,15 @@
+{
+    "id": "generations:teachy_tv",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Teachy TV"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/teachy_tv"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "id": "generations:tri_pass",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Tri Pass"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/tri_pass"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

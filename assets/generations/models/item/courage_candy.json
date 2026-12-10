@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/courage_candy"
+    "layer0": "generations:item/quest_items/courage_candy"
   }
 }

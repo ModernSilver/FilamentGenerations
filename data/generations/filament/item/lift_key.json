@@ -1,0 +1,15 @@
+{
+    "id": "generations:lift_key",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Lift Key"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/lift_key"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

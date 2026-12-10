@@ -1,0 +1,15 @@
+{
+    "id": "generations:tm_case",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "TM Case"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/tm_case"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "id": "generations:bike_voucher",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Bike Voucher"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/bike_voucher"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

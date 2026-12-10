@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/fame_checker"
+    "layer0": "generations:item/quest_items/fame_checker"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/festival_ticket"
+    "layer0": "generations:item/quest_items/festival_ticket"
   }
 }

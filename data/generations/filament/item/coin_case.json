@@ -1,0 +1,15 @@
+{
+    "id": "generations:coin_case",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Coin Case"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/coin_case"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

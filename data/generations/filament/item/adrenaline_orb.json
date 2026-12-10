@@ -1,7 +1,7 @@
 {
     "id": "generations:adrenaline_orb",
     "vanillaItem": "minecraft:paper",
-	"translations": {
+	  "translations": {
       "en_us": "Adrenaline Orb"
     },
     "itemResource": {

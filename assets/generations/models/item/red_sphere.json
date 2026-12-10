@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/red_sphere"
+    "layer0": "generations:item/quest_items/red_sphere"
   }
 }

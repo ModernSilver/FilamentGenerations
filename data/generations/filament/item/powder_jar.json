@@ -1,0 +1,15 @@
+{
+    "id": "generations:powder_jar",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Powder Jar"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/powder_jar"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

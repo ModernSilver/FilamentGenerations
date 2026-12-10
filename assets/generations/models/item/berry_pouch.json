@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/berry_pouch"
+    "layer0": "generations:item/quest_items/berry_pouch"
   }
 }

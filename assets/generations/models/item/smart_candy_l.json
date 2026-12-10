@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "generations:item/unimplemented/smart_candy_l"
+    "layer0": "generations:item/quest_items/smart_candy_l"
   }
 }
