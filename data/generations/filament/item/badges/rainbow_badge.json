@@ -1,0 +1,15 @@
+{
+    "id": "generations:rainbow_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Rainbow Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/rainbow_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

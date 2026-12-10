@@ -1,0 +1,15 @@
+{
+    "id": "generations:boulder_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Boulder Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/boulder_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "id": "generations:earth_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Earth Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/earth_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

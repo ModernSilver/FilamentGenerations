@@ -1,0 +1,15 @@
+{
+    "id": "generations:thunder_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Thunder Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/thunder_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

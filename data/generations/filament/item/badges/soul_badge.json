@@ -1,0 +1,15 @@
+{
+    "id": "generations:soul_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Soul Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/soul_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

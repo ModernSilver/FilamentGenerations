@@ -1,0 +1,15 @@
+{
+    "id": "generations:marsh_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Marsh Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/marsh_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

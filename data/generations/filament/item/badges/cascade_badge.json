@@ -1,0 +1,15 @@
+{
+    "id": "generations:cascade_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Cascade Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/cascade_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}

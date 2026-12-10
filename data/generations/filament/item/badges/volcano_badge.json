@@ -1,0 +1,15 @@
+{
+    "id": "generations:volcano_badge",
+    "vanillaItem": "minecraft:paper",
+	"translations": {
+      "en_us": "Volcano Badge"
+    },
+    "itemResource": {
+      "models": {
+        "default": "generations:item/volcano_badge"
+      }
+    },
+    "properties": {
+      "stackSize": 64
+    }
+}
