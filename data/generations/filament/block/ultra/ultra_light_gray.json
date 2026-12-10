@@ -1,0 +1,19 @@
+{
+    "id": "generations:ultra_light_gray",
+    "translations": {
+      "en_us": "Ultra Light Gray"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/ultra_light_gray"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:sea_lantern",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "sea_lantern",
+        "lightEmission": 15
+    }
+}

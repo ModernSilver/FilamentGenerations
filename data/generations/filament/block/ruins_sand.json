@@ -1,0 +1,25 @@
+{
+    "id": "generations:ruins_sand",
+    "translations": {
+      "en_us": "Ruins Sand"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/ruins_sand"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:sand",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "sand"
+    },
+    "behaviors": {
+        "falling_block": {
+            "delayAfterPlace": 2,
+            "landSound": "minecraft:block.sand.land",
+            "breakSound": "minecraft:block.sand.break"
+        }
+    }
+}
