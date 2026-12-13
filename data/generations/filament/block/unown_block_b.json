@@ -1,0 +1,18 @@
+{
+    "id": "generations:unown_block_b",
+    "translations": {
+        "en_us": "Unown Block B"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/unown_block_b"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

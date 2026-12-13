@@ -1,0 +1,18 @@
+{
+    "id": "generations:water_quartz",
+    "translations": {
+        "en_us": "Water Quartz"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/water_quartz"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

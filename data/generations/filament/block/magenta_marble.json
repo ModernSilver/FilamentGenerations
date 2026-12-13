@@ -1,0 +1,18 @@
+{
+    "id": "generations:magenta_marble",
+    "translations": {
+        "en_us": "Magenta Marble"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/magenta_marble"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

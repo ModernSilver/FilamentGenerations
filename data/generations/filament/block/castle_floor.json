@@ -1,0 +1,18 @@
+{
+    "id": "generations:castle_floor",
+    "translations": {
+        "en_us": "Castle Floor"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/castle_floor"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

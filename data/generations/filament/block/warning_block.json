@@ -1,0 +1,18 @@
+{
+    "id": "generations:warning_block",
+    "translations": {
+        "en_us": "Warning Block"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/warning_block"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

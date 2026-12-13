@@ -1,0 +1,18 @@
+{
+    "id": "generations:stripped_ultra_jungle_log",
+    "translations": {
+        "en_us": "Stripped Ultra Jungle Log"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/stripped_ultra_jungle_log"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

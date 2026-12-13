@@ -1,0 +1,18 @@
+{
+    "id": "generations:ultra_jungle_log",
+    "translations": {
+        "en_us": "Ultra Jungle Log"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/ultra_jungle_log"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

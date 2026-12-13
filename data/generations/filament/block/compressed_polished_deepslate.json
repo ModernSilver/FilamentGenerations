@@ -1,0 +1,18 @@
+{
+    "id": "generations:compressed_polished_deepslate",
+    "translations": {
+        "en_us": "Compressed Polished Deepslate"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/compressed_polished_deepslate"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

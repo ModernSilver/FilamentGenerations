@@ -1,0 +1,18 @@
+{
+    "id": "generations:compressed_polished_andesite",
+    "translations": {
+        "en_us": "Compressed Polished Andesite"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/compressed_polished_andesite"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

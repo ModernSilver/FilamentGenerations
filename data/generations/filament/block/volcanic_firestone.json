@@ -1,0 +1,18 @@
+{
+    "id": "generations:volcanic_firestone",
+    "translations": {
+        "en_us": "Volcanic Firestone"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/volcanic_firestone"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

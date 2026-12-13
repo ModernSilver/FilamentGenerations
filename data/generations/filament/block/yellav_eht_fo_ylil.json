@@ -1,0 +1,18 @@
+{
+    "id": "generations:yellav_eht_fo_ylil",
+    "translations": {
+        "en_us": "Yellav Eht Fo Ylil"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/yellav_eht_fo_ylil"
+        }
+    },
+    "blockModelType": "tripwire_block_flat",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

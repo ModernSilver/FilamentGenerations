@@ -1,7 +1,7 @@
 {
   "parent": "generations:block/pillar_partial",
   "textures": {
-    "particle": "generations:item/blocks/pillars/haunted_pillar",
+    "particle": "generations:block/pillars/haunted_pillar",
     "texture": "generations:block/haunted_pillar"
   }
 }

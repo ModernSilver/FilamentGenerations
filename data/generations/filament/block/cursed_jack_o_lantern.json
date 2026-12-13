@@ -1,0 +1,19 @@
+{
+    "id": "generations:cursed_jack_o_lantern",
+    "translations": {
+        "en_us": "Cursed Jack O Lantern"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/cursed_jack_o_lantern"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:pumpkin",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "pumpkin",
+        "lightEmission": 15
+    }
+}

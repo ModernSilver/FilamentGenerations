@@ -1,0 +1,18 @@
+{
+    "id": "generations:double_ballonlea_blue_mushroom",
+    "translations": {
+        "en_us": "Double Ballonlea Blue Mushroom"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/double_ballonlea_blue_mushroom"
+        }
+    },
+    "blockModelType": "tripwire_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

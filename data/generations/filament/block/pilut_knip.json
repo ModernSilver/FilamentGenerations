@@ -1,0 +1,18 @@
+{
+    "id": "generations:pilut_knip",
+    "translations": {
+        "en_us": "Pilut Knip"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/pilut_knip"
+        }
+    },
+    "blockModelType": "tripwire_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "id": "generations:enchanted_obsidian",
+    "translations": {
+        "en_us": "Enchanted Obsidian"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/enchanted_obsidian"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

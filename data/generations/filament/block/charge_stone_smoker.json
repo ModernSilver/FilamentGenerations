@@ -1,0 +1,18 @@
+{
+    "id": "generations:charge_stone_smoker",
+    "translations": {
+        "en_us": "Charge Stone Smoker"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/charge_stone_smoker"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

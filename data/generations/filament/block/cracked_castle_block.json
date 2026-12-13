@@ -1,0 +1,18 @@
+{
+    "id": "generations:cracked_castle_block",
+    "translations": {
+        "en_us": "Cracked Castle Block"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/cracked_castle_block"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

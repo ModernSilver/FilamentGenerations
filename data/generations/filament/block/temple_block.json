@@ -1,0 +1,18 @@
+{
+    "id": "generations:temple_block",
+    "translations": {
+        "en_us": "Temple Block"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/temple_block"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

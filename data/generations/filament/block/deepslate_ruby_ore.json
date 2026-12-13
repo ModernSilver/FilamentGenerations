@@ -1,0 +1,18 @@
+{
+    "id": "generations:deepslate_ruby_ore",
+    "translations": {
+        "en_us": "Deepslate Ruby Ore"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/deepslate_ruby_ore"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

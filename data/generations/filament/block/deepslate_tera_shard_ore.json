@@ -1,0 +1,18 @@
+{
+    "id": "generations:deepslate_tera_shard_ore",
+    "translations": {
+        "en_us": "Deepslate Tera Shard Ore"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/deepslate_tera_shard_ore"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

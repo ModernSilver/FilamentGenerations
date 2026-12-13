@@ -1,0 +1,18 @@
+{
+    "id": "generations:red_marble",
+    "translations": {
+        "en_us": "Red Marble"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/red_marble"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

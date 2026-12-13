@@ -1,0 +1,18 @@
+{
+    "id": "generations:pokecenter_roof_2",
+    "translations": {
+        "en_us": "Pokecenter Roof 2"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/pokecenter_roof_2"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

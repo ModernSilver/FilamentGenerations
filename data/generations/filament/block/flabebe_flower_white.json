@@ -1,0 +1,18 @@
+{
+    "id": "generations:flabebe_flower_white",
+    "translations": {
+        "en_us": "Flabebe Flower White"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/flabebe_flower_white"
+        }
+    },
+    "blockModelType": "tripwire_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

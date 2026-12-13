@@ -1,0 +1,18 @@
+{
+    "id": "generations:white_poke_brick",
+    "translations": {
+        "en_us": "White Poke Brick"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/white_poke_brick"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

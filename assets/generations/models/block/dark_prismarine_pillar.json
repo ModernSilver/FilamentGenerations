@@ -1,7 +1,7 @@
 {
   "parent": "generations:block/pillar",
   "textures": {
-    "particle": "generations:item/blocks/pillars/dark_prismarine_pillar",
+    "particle": "generations:block/pillars/dark_prismarine_pillar",
     "texture": "generations:block/dark_prismarine_pillar"
   }
 }

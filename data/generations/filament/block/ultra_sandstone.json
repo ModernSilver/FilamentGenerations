@@ -1,0 +1,18 @@
+{
+    "id": "generations:ultra_sandstone",
+    "translations": {
+        "en_us": "Ultra Sandstone"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/ultra_sandstone"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

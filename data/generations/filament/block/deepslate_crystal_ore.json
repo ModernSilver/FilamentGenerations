@@ -1,0 +1,18 @@
+{
+    "id": "generations:deepslate_crystal_ore",
+    "translations": {
+        "en_us": "Deepslate Crystal Ore"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/deepslate_crystal_ore"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

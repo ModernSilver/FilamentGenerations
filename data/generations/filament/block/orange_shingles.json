@@ -1,0 +1,18 @@
+{
+    "id": "generations:orange_shingles",
+    "translations": {
+        "en_us": "Orange Shingles"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/orange_shingles"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

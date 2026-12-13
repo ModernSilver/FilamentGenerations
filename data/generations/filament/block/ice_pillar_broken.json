@@ -1,0 +1,18 @@
+{
+    "id": "generations:ice_pillar_broken",
+    "translations": {
+        "en_us": "Ice Pillar Broken"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/ice_pillar_broken"
+        }
+    },
+    "blockModelType": "transparent_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

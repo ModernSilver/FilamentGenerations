@@ -1,0 +1,18 @@
+{
+    "id": "generations:silicon_block",
+    "translations": {
+        "en_us": "Silicon Block"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/silicon_block"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

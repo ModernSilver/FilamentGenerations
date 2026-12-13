@@ -1,0 +1,18 @@
+{
+    "id": "generations:broken_castle_pillar_partial",
+    "translations": {
+        "en_us": "Broken Castle Pillar Partial"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/broken_castle_pillar_partial"
+        }
+    },
+    "blockModelType": "transparent_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

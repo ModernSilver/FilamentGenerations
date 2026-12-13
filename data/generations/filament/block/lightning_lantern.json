@@ -1,0 +1,19 @@
+{
+    "id": "generations:lightning_lantern",
+    "translations": {
+        "en_us": "Lightning Lantern"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/lightning_lantern"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:sea_lantern",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "sea_lantern",
+        "lightEmission": 15
+    }
+}

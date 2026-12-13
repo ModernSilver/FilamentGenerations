@@ -1,0 +1,18 @@
+{
+    "id": "generations:purple_shingles",
+    "translations": {
+        "en_us": "Purple Shingles"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/purple_shingles"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "id": "generations:volcanic_stone_furnace",
+    "translations": {
+        "en_us": "Volcanic Stone Furnace"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/volcanic_stone_furnace"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

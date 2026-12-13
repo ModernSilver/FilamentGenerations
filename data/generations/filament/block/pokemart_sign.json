@@ -1,0 +1,18 @@
+{
+    "id": "generations:pokemart_sign",
+    "translations": {
+        "en_us": "Pokemart Sign"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/pokemart_sign"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

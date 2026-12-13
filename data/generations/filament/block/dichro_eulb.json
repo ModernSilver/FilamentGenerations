@@ -1,0 +1,18 @@
+{
+    "id": "generations:dichro_eulb",
+    "translations": {
+        "en_us": "Dichro Eulb"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/dichro_eulb"
+        }
+    },
+    "blockModelType": "tripwire_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

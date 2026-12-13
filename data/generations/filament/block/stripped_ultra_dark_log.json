@@ -1,0 +1,18 @@
+{
+    "id": "generations:stripped_ultra_dark_log",
+    "translations": {
+        "en_us": "Stripped Ultra Dark Log"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/stripped_ultra_dark_log"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

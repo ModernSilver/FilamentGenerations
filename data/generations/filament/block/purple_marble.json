@@ -1,0 +1,18 @@
+{
+    "id": "generations:purple_marble",
+    "translations": {
+        "en_us": "Purple Marble"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/purple_marble"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

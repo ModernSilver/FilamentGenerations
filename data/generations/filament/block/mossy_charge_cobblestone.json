@@ -1,0 +1,18 @@
+{
+    "id": "generations:mossy_charge_cobblestone",
+    "translations": {
+        "en_us": "Mossy Charge Cobblestone"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/mossy_charge_cobblestone"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "id": "generations:golden_temple_sand",
+    "translations": {
+        "en_us": "Golden Temple Sand"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/golden_temple_sand"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

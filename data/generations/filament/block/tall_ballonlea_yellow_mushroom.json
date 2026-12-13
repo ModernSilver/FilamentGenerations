@@ -1,0 +1,18 @@
+{
+    "id": "generations:tall_ballonlea_yellow_mushroom",
+    "translations": {
+        "en_us": "Tall Ballonlea Yellow Mushroom"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/tall_ballonlea_yellow_mushroom"
+        }
+    },
+    "blockModelType": "tripwire_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}

@@ -1,7 +1,7 @@
 {
   "parent": "generations:block/pillar_connected",
   "textures": {
-    "particle": "generations:item/blocks/pillars/ice_pillar",
+    "particle": "generations:block/pillars/ice_pillar",
     "texture": "generations:block/ice_pillar"
   }
 }

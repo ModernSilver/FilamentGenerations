@@ -1,0 +1,18 @@
+{
+    "id": "generations:golden_temple_prismarine_bricks",
+    "translations": {
+        "en_us": "Golden Temple Prismarine Bricks"
+    },
+    "blockResource": {
+        "models": {
+            "default": "generations:block/golden_temple_prismarine_bricks"
+        }
+    },
+    "blockModelType": "full_block",
+    "properties": {
+        "destroyTime": 1,
+        "blockBase": "minecraft:white_concrete",
+        "blockHardness": 0.5,
+        "blockSoundGroup": "stone"
+    }
+}
